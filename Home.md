@@ -25,11 +25,11 @@ sbt new folio-sec/reladomo-first-example.g8
 ```scala
 lazy val root = (project in file("."))
   .settings(
-    scalaVersion := "2.12.3",
+    scalaVersion := "2.12.",
     libraryDependencies ++= Seq(
       "com.folio-sec"  %% "reladomo-scala-common" % "{latest version}",
       "com.h2database" %  "h2"                    % "1.4.196",
-      "org.scalatest"  %% "scalatest"             % "3.0.3"        % "test"
+      "org.scalatest"  %% "scalatest"             % "3.0.4"        % "test"
     )
   )
   .enablePlugins(ReladomoPlugin)
@@ -91,9 +91,9 @@ The sbt plugin is mandatory to use. The plugin does the following tasks beforeha
 - generates both Java and Scala code from Reladomo configuration files
 - generates DDLs from Reladomo configuration files
 
-The generated source files are placed under `target/scala-{scala bin version}/src_managed/main` directory by default and are managed to be available in the classpath while compilation.
+The generated source files are placed under `target/scala-{scala bin version}/src_managed/main` directory by default and are managed to be  in the classpath during compilation.
 
-The following settings are enabled by default. You can modify any of them in your `build.sbt`.
+Default enables the following settings. You can modify any of them in your `build.sbt`.
 
 ```scala
 lazy val baseSettings: Seq[Def.Setting[_]] = Seq(
@@ -153,12 +153,12 @@ lazy val reladomoScalaV = "{latest version}"
 
 lazy val root = (project in file("."))
   .settings(
-    scalaVersion := "2.12.3",
+    scalaVersion := "2.12.4",
     libraryDependencies ++= Seq(
       "com.folio-sec"  %% "reladomo-scala-common"              % reladomoScalaV,
       "com.folio-sec"  %% "reladomo-scala-twitter-6.45-common" % reladomoScalaV,
       "com.h2database" %  "h2"                                 % "1.4.196"      % "test",
-      "org.scalatest"  %% "scalatest"                          % "3.0.3"        % "test"
+      "org.scalatest"  %% "scalatest"                          % "3.0.4"        % "test"
     ),
     reladomoScalaApiFutureType in Compile := "twitter"
   )
