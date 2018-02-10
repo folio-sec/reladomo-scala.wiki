@@ -25,7 +25,7 @@ sbt new folio-sec/reladomo-first-example.g8
 ```scala
 lazy val root = (project in file("."))
   .settings(
-    scalaVersion := "2.12.",
+    scalaVersion := "2.12.4",
     libraryDependencies ++= Seq(
       "com.folio-sec"  %% "reladomo-scala-common" % "{latest version}",
       "com.h2database" %  "h2"                    % "1.4.196",
@@ -46,7 +46,7 @@ addSbtPlugin("com.folio-sec" % "sbt-reladomo-plugin" % "{latest version}")
 Supported sbt versions: 0.13.x, 1.0.x
 
 ```
-sbt.version=0.13.16
+sbt.version=0.13.7
 ```
 
 ### src/main/resources
